@@ -1,9 +1,9 @@
 {
   "snapshot_date": "2026-09-12",
-  "record_count": 318,
-  "resource_count": 313,
+  "record_count": 319,
+  "resource_count": 314,
   "candidate_count": 5,
-  "linked_record_count": 318,
+  "linked_record_count": 319,
   "records": [
     {
       "id": "SUP-RESEARCH-008",
@@ -4436,6 +4436,24 @@
       ],
       "catalog_record_date": null,
       "section": "tools",
+      "record_kind": "resource"
+    },
+    {
+      "id": "COMM-humanpen-skill",
+      "name": "HumanPen（humanpen-skill）",
+      "type": "Skill",
+      "category": "论文读写",
+      "description": "在 Claude Code、Codex 等 agent 中把 .docx/.pptx 论文、报告或课件交给 HumanPen 云服务，按原文语言改写全文或指定段落（支持 35 种语言，含阿拉伯语），也可统一引用格式或按字数精简；保留排版、表格、引用和公式，默认另存改写后的副本。需 HumanPen API Key，按处理字数扣积分，新账号有免费积分。",
+      "source_url": "https://github.com/humanpen/humanpen-skill",
+      "tags": [
+        "文档改写",
+        "DOCX",
+        "PPTX",
+        "论文修改",
+        "多语言"
+      ],
+      "catalog_record_date": null,
+      "section": "skills",
       "record_kind": "resource"
     },
     {
