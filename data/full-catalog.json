@@ -1,9 +1,9 @@
 {
   "snapshot_date": "2026-09-12",
-  "record_count": 318,
-  "resource_count": 313,
+  "record_count": 319,
+  "resource_count": 314,
   "candidate_count": 5,
-  "linked_record_count": 318,
+  "linked_record_count": 319,
   "records": [
     {
       "id": "SUP-RESEARCH-008",
@@ -4436,6 +4436,22 @@
       ],
       "catalog_record_date": null,
       "section": "tools",
+      "record_kind": "resource"
+    },
+    {
+      "id": "COMM-webextrator-mcp",
+      "name": "WebExtrator MCP",
+      "type": "MCP",
+      "category": "文献研究",
+      "description": "把研究机构公告或项目主页的网址交给工具，提取结构化内容或获取动态网页渲染结果，按任务编号批量查回，供整理资料时逐条核对原文。需 Ace Data Cloud 账号与相应 API 权限，云端处理按量计费。",
+      "source_url": "https://github.com/AceDataCloud/WebExtratorMCP",
+      "tags": [
+        "网页采集",
+        "动态网页",
+        "资料整理"
+      ],
+      "catalog_record_date": null,
+      "section": "mcp",
       "record_kind": "resource"
     },
     {

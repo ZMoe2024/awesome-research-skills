@@ -2,7 +2,7 @@
 
 [返回首页](../README.md) · [数据与核对说明](../DATA.md)
 
-313 项资源，另有 5 条候选与待核验记录。
+314 项资源，另有 5 条候选与待核验记录。
 
 用途与类型沿用收录信息，未逐项重新实测；候选和原站排除项保留状态说明。
 
@@ -10,7 +10,7 @@
 ## 科研工具与技能
 
 <a id="literature"></a>
-### 文献研究（52）
+### 文献研究（53）
 
 - [@futurelab-studio/latest-science-mcp](https://www.npmjs.com/package/@futurelab-studio/latest-science-mcp) — latest-science-mcp 从 arXiv 和 OpenAlex 收集最新科学论文。 `[工具连接服务（MCP）]`
 - [@perplexity-ai/mcp-server](https://docs.perplexity.ai/guides/mcp-server) — Perplexity 官方 MCP 把实时网页搜索和研究能力接给 agent。 `[工具连接服务（MCP）]`
@@ -60,6 +60,7 @@
 - [strata-mcp](https://github.com/vjrivmon/strata-mcp) — 帮研究生把论文检索、分析、gap 和草稿保存在项目级 SQLite 研究库里。 `[工具连接服务（MCP）]`
 - [tavily-mcp](https://www.npmjs.com/package/tavily-mcp) — Tavily MCP 提供高级网页搜索和抽取，可用于调研与工具采集。 `[工具连接服务（MCP）]`
 - [video-moment-retrieval-research-radar](https://github.com/tianxinlin666/video-moment-retrieval-research-radar) — 跟踪 Video Moment Retrieval 研究前沿；输出论文雷达/benchmark/leaderboard。 `[AI 技能（Skill）]`
+- [WebExtrator MCP](https://github.com/AceDataCloud/WebExtratorMCP) — 把研究机构公告或项目主页的网址交给工具，提取结构化内容或获取动态网页渲染结果，按任务编号批量查回，供整理资料时逐条核对原文。需 Ace Data Cloud 账号与相应 API 权限，云端处理按量计费。 `[工具连接服务（MCP）]`
 - [yy/claude-scholar](https://github.com/yy/claude-scholar) — 提供文献元数据、引用检查、LaTeX 清理、数学推导验证和 arXiv 投稿准备等学术小工具。 `[AI 技能（Skill）]`
 - [zotero-mcp-claude-code](https://github.com/lricher7329/zotero-mcp-claude-code) — 帮研究生查询、整理和调用 Zotero 文献库，产出文献条目、笔记和引用材料。 `[工具连接服务（MCP）]`
 - [zotero-obsidian-skill](https://github.com/WindZh03/zotero-obsidian-skill) — 读取 Zotero 分类论文，写入 Obsidian notes；输出Markdown 笔记。 `[AI 技能（Skill）]`
