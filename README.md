@@ -52,19 +52,19 @@
 
 **[推荐／自荐一个工具](https://github.com/ZMoe2024/awesome-research-skills/issues/new?template=add-resource.yml)** · [查看投稿说明](CONTRIBUTING.md) · [分享教程选题](https://github.com/ZMoe2024/awesome-research-skills/issues/new?template=tutorial.yml)
 
-**[查看资源清单](lists/all.md)**：313 项资源，另有 5 条候选与待核验记录。按具体项目或工具条目整理，用途与可用性以原项目文档为准。
+**[查看资源清单](lists/all.md)**：314 项资源，另有 5 条候选与待核验记录。按具体项目或工具条目整理，用途与可用性以原项目文档为准。
 
 ## 全部目录
 
 - [AI 技能清单（Skill）](#skills)：107 项，含同时提供工具连接的项目。
-- [工具连接服务（MCP）](lists/mcp.md)：132 项。
+- [工具连接服务（MCP）](lists/mcp.md)：133 项。
 - [其他科研工具](lists/tools.md)：38 项。
 - [科研工作台与智能助手](lists/workspaces.md)：11 条。
 - [研究模板](lists/templates.md)：1 条。
 - [设计、传播与其他延伸工具](lists/related.md)：24 条。
 - [候选与待核验记录](lists/review.md)：5 条。
 
-前三份清单合计 277 项。科研工作台、研究模板和延伸工具单独列出，各组互不重复。
+前三份清单合计 278 项。科研工作台、研究模板和延伸工具单独列出，各组互不重复。
 
 ## 从这里开始
 
@@ -273,9 +273,9 @@
 
 ## 更多科研工具
 
-- [工具连接服务（MCP）](lists/mcp.md)：132 项；兼有 AI 技能的项目已归入上面的技能清单。
+- [工具连接服务（MCP）](lists/mcp.md)：133 项；兼有 AI 技能的项目已归入上面的技能清单。
 - [其他工具清单](lists/tools.md)：38 项软件、CLI、工具包、插件和工作流。
-- [资源总表](lists/all.md)：313 项资源与 5 条待核验记录。
+- [资源总表](lists/all.md)：314 项资源与 5 条待核验记录。
 - [完整 JSON 数据](data/full-catalog.json)：保留稳定 ID 与分组状态，方便检索、同步和二次整理。
 
 ## 收录与更新

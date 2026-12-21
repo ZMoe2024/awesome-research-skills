@@ -3,14 +3,14 @@
 
 [返回首页](../README.md) · [收录说明](../DATA.md)
 
-共 132 项，按科研任务分类。Skill + MCP 已放入首页 Skill 清单；条目不重复计数。
+共 133 项，按科研任务分类。Skill + MCP 已放入首页 Skill 清单；条目不重复计数。
 
 类型与用途来自目录记录，未逐项重新实测。标有 `目录来源` 的链接仍待补充原项目地址。费用、依赖和可用性以原项目说明为准。
 
 [文献研究](#literature) · [论文读写](#writing) · [数据分析](#data) · [图表展示](#figures) · [专业软件](#software) · [生医实验](#biomed) · [知识协作](#knowledge) · [通用科研](#general)
 
 <a id="literature"></a>
-### 文献研究（28）
+### 文献研究（29）
 
 - [@futurelab-studio/latest-science-mcp](https://www.npmjs.com/package/@futurelab-studio/latest-science-mcp) — latest-science-mcp 从 arXiv 和 OpenAlex 收集最新科学论文。 `[工具连接服务（MCP）]`
 - [@perplexity-ai/mcp-server](https://docs.perplexity.ai/guides/mcp-server) — Perplexity 官方 MCP 把实时网页搜索和研究能力接给 agent。 `[工具连接服务（MCP）]`
@@ -38,6 +38,7 @@
 - [semantic-scholar-skills](https://github.com/zongmin-yu/semantic-scholar-skills) — 帮研究生搜索论文、追引用和找相关工作，产出论文列表、引用网络和推荐。 `[工具连接服务（MCP）]`
 - [strata-mcp](https://github.com/vjrivmon/strata-mcp) — 帮研究生把论文检索、分析、gap 和草稿保存在项目级 SQLite 研究库里。 `[工具连接服务（MCP）]`
 - [tavily-mcp](https://www.npmjs.com/package/tavily-mcp) — Tavily MCP 提供高级网页搜索和抽取，可用于调研与工具采集。 `[工具连接服务（MCP）]`
+- [WebExtrator MCP](https://github.com/AceDataCloud/WebExtratorMCP) — 把研究机构公告或项目主页的网址交给工具，提取结构化内容或获取动态网页渲染结果，按任务编号批量查回，供整理资料时逐条核对原文。需 Ace Data Cloud 账号与相应 API 权限，云端处理按量计费。 `[工具连接服务（MCP）]`
 - [zotero-mcp-claude-code](https://github.com/lricher7329/zotero-mcp-claude-code) — 帮研究生查询、整理和调用 Zotero 文献库，产出文献条目、笔记和引用材料。 `[工具连接服务（MCP）]`
 - [zotpilot](https://github.com/xunhe730/zotpilot) — Zotero MCP + agent skill；输出Zotero 查询/笔记/管理。 `[工具连接服务（MCP）]`
 
