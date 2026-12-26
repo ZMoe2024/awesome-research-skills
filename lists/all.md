@@ -2,7 +2,7 @@
 
 [返回首页](../README.md) · [数据与核对说明](../DATA.md)
 
-313 项资源，另有 5 条候选与待核验记录。
+314 项资源，另有 5 条候选与待核验记录。
 
 用途与类型沿用收录信息，未逐项重新实测；候选和原站排除项保留状态说明。
 
@@ -66,12 +66,13 @@
 - [zotpilot](https://github.com/xunhe730/zotpilot) — Zotero MCP + agent skill；输出Zotero 查询/笔记/管理。 `[工具连接服务（MCP）]`
 
 <a id="writing"></a>
-### 论文读写（26）
+### 论文读写（27）
 
 - [academic-paper-skills](https://github.com/lishix520/academic-paper-skills) — 论文规划与写作框架；输出论文大纲/章节草稿/检查点。 `[AI 技能（Skill）]`
 - [Academic-Paper-Skills](https://github.com/DELONG-L/Academic-Paper-Skills) — 论文写作、图表和审查工作流 `[AI 技能（Skill）]`
 - [academic-rebuttal-manager](https://mcpmarket.com/tools/skills/academic-rebuttal-manager) — Academic Rebuttal Manager 帮研究生把审稿意见拆成任务清单，生成逐条回复、修订计划和核验清单。 `[AI 技能（Skill） · 目录来源]`
 - [academic-writing-skills](https://github.com/bahayonghang/academic-writing-skills) — 已有论文的格式检查、语言修改和引用核验 `[AI 技能（Skill）]`
+- [AE Mock Review](https://github.com/hakuitachi/autoresearch-me-research-agent-kit/tree/HEAD/skills/05-ae-mock-review) — 输入作者自己的稿件和目标期刊或会议，分别做方法学审稿人、实证或领域审稿人两轮模拟评审，再给出副主编或领域主席式综合意见，标出投稿前应修改的问题。 `[AI 技能（Skill）]`
 - [agent-research-skills](https://github.com/lingzhi227/agent-research-skills) — 系统文献综述与研究流程；输出综述/实验设计/PPT。 `[AI 技能（Skill）]`
 - [ARIS rebuttal skill](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/rebuttal/SKILL.md) — ARIS rebuttal skill 解析外部审稿意见，强制覆盖和 grounding，生成安全文本回复与修订核对表。 `[AI 技能（Skill）]`
 - [arxiv-latex-mcp](https://github.com/takashiishida/arxiv-latex-mcp) — 阅读数学、物理、机器学习等 arXiv 论文时，需要直接取 LaTeX 源码理解公式和定理 `[工具连接服务（MCP）]`
