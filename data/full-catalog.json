@@ -1,9 +1,9 @@
 {
   "snapshot_date": "2026-09-12",
-  "record_count": 318,
-  "resource_count": 313,
+  "record_count": 319,
+  "resource_count": 314,
   "candidate_count": 5,
-  "linked_record_count": 318,
+  "linked_record_count": 319,
   "records": [
     {
       "id": "SUP-RESEARCH-008",
@@ -4436,6 +4436,24 @@
       ],
       "catalog_record_date": null,
       "section": "tools",
+      "record_kind": "resource"
+    },
+    {
+      "id": "COMM-ae-mock-review",
+      "name": "AE Mock Review",
+      "type": "Skill",
+      "category": "论文读写",
+      "description": "输入作者自己的稿件和目标期刊或会议，分别做方法学审稿人、实证或领域审稿人两轮模拟评审，再给出副主编或领域主席式综合意见，标出投稿前应修改的问题。",
+      "source_url": "https://github.com/hakuitachi/autoresearch-me-research-agent-kit/tree/HEAD/skills/05-ae-mock-review",
+      "tags": [
+        "模拟审稿",
+        "投稿前检查",
+        "同行评审",
+        "AE",
+        "Skill"
+      ],
+      "catalog_record_date": null,
+      "section": "skills",
       "record_kind": "resource"
     },
     {

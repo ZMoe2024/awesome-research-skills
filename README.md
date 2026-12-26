@@ -52,11 +52,11 @@
 
 **[推荐／自荐一个工具](https://github.com/ZMoe2024/awesome-research-skills/issues/new?template=add-resource.yml)** · [查看投稿说明](CONTRIBUTING.md) · [分享教程选题](https://github.com/ZMoe2024/awesome-research-skills/issues/new?template=tutorial.yml)
 
-**[查看资源清单](lists/all.md)**：313 项资源，另有 5 条候选与待核验记录。按具体项目或工具条目整理，用途与可用性以原项目文档为准。
+**[查看资源清单](lists/all.md)**：314 项资源，另有 5 条候选与待核验记录。按具体项目或工具条目整理，用途与可用性以原项目文档为准。
 
 ## 全部目录
 
-- [AI 技能清单（Skill）](#skills)：107 项，含同时提供工具连接的项目。
+- [AI 技能清单（Skill）](#skills)：108 项，含同时提供工具连接的项目。
 - [工具连接服务（MCP）](lists/mcp.md)：132 项。
 - [其他科研工具](lists/tools.md)：38 项。
 - [科研工作台与智能助手](lists/workspaces.md)：11 条。
@@ -64,7 +64,7 @@
 - [设计、传播与其他延伸工具](lists/related.md)：24 条。
 - [候选与待核验记录](lists/review.md)：5 条。
 
-前三份清单合计 277 项。科研工作台、研究模板和延伸工具单独列出，各组互不重复。
+前三份清单合计 278 项。科研工作台、研究模板和延伸工具单独列出，各组互不重复。
 
 ## 从这里开始
 
@@ -154,12 +154,13 @@
 - [zotero-obsidian-skill](https://github.com/WindZh03/zotero-obsidian-skill) — 读取 Zotero 分类论文，写入 Obsidian notes；输出Markdown 笔记。 `[AI 技能（Skill）]`
 
 <a id="writing"></a>
-### 论文读写（21）
+### 论文读写（22）
 
 - [academic-paper-skills](https://github.com/lishix520/academic-paper-skills) — 论文规划与写作框架；输出论文大纲/章节草稿/检查点。 `[AI 技能（Skill）]`
 - [Academic-Paper-Skills](https://github.com/DELONG-L/Academic-Paper-Skills) — 论文写作、图表和审查工作流 `[AI 技能（Skill）]`
 - [academic-rebuttal-manager](https://mcpmarket.com/tools/skills/academic-rebuttal-manager) — Academic Rebuttal Manager 帮研究生把审稿意见拆成任务清单，生成逐条回复、修订计划和核验清单。 `[AI 技能（Skill） · 目录来源]`
 - [academic-writing-skills](https://github.com/bahayonghang/academic-writing-skills) — 已有论文的格式检查、语言修改和引用核验 `[AI 技能（Skill）]`
+- [AE Mock Review](https://github.com/hakuitachi/autoresearch-me-research-agent-kit/tree/HEAD/skills/05-ae-mock-review) — 输入作者自己的稿件和目标期刊或会议，分别做方法学审稿人、实证或领域审稿人两轮模拟评审，再给出副主编或领域主席式综合意见，标出投稿前应修改的问题。 `[AI 技能（Skill）]`
 - [agent-research-skills](https://github.com/lingzhi227/agent-research-skills) — 系统文献综述与研究流程；输出综述/实验设计/PPT。 `[AI 技能（Skill）]`
 - [ARIS rebuttal skill](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/rebuttal/SKILL.md) — ARIS rebuttal skill 解析外部审稿意见，强制覆盖和 grounding，生成安全文本回复与修订核对表。 `[AI 技能（Skill）]`
 - [codex-claude-academic-skills](https://github.com/zLanqing/codex-claude-academic-skills) — 论文阅读报告、PPT/Word、写作润色、科学计算；输出Word/PPT/图表/论文文本。 `[AI 技能（Skill）]`
@@ -275,7 +276,7 @@
 
 - [工具连接服务（MCP）](lists/mcp.md)：132 项；兼有 AI 技能的项目已归入上面的技能清单。
 - [其他工具清单](lists/tools.md)：38 项软件、CLI、工具包、插件和工作流。
-- [资源总表](lists/all.md)：313 项资源与 5 条待核验记录。
+- [资源总表](lists/all.md)：314 项资源与 5 条待核验记录。
 - [完整 JSON 数据](data/full-catalog.json)：保留稳定 ID 与分组状态，方便检索、同步和二次整理。
 
 ## 收录与更新
